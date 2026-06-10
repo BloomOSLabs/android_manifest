@@ -640,4 +640,22 @@
 
   <repo-hooks in-project="platform/tools/repohooks" enabled-list="pre-upload" />
 
+  <!-- BloomOS -->
+
+  <project
+      path="vendor/bloom"
+      name="BloomOSLabs/vendor_bloom"
+      revision="bloom-1.0" />
+
+  <project
+      path="device/oppo/OP4C7D"
+      name="BloomOSLabs/android_device_oppo_OP4C7D"
+      revision="bloom-1.0" />
+
+  <project
+      path="vendor/oppo/OP4C7D"
+      name="BloomOSLabs/proprietary_vendor_oppo_OP4C7D"
+      revision="bloom-1.0" />
+
+
 </manifest>
