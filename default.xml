@@ -18,9 +18,34 @@
            sync-c="true"
            sync-j="4" />
 
+
+  <!-- BloomOS -->
+
+  <project
+      path="vendor/bloom"
+      name="BloomOSLabs/vendor_bloom"
+      revision="bloom-1.0" />
+
+  <project
+      path="device/oppo/OP4C7D"
+      name="BloomOSLabs/android_device_oppo_OP4C7D"
+      revision="bloom-1.0" />
+
+  <project
+      path="vendor/oppo/OP4C7D"
+      name="BloomOSLabs/proprietary_vendor_oppo_OP4C7D"
+      revision="bloom-1.0" />
+
+  <project path="frameworks/opt/mediatek" name="BloomOSLabs/android_frameworks_opt_mediatek" revision="bloom-1.0" />
+  <project path="vendor/oppo/frameworks" name="BloomOSLabs/android_vendor_oppo_frameworks" revision="bloom-1.0" />
+  <project path="ota" name="BloomOSLabs/ota" revision="bloom-1.0" />
+
   <!-- AOSP Projects -->
 
-  <project path="build/make" name="LineageOS/android_build" groups="pdk" >
+  <project path="build/make"
+ 		   name="BloomOSLabs/android_build" 
+ 		   groups="pdk"
+ 		   revision="bloom-1.0">
     <copyfile src="core/root.mk" dest="Makefile" />
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
     <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
@@ -639,23 +664,5 @@
   <include name="snippets/lineage.xml" />
 
   <repo-hooks in-project="platform/tools/repohooks" enabled-list="pre-upload" />
-
-  <!-- BloomOS -->
-
-  <project
-      path="vendor/bloom"
-      name="BloomOSLabs/vendor_bloom"
-      revision="bloom-1.0" />
-
-  <project
-      path="device/oppo/OP4C7D"
-      name="BloomOSLabs/android_device_oppo_OP4C7D"
-      revision="bloom-1.0" />
-
-  <project
-      path="vendor/oppo/OP4C7D"
-      name="BloomOSLabs/proprietary_vendor_oppo_OP4C7D"
-      revision="bloom-1.0" />
-
 
 </manifest>
